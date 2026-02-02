@@ -1,8 +1,8 @@
 # Time series ML algo comparision
 
-***
+****
 
-## 📊 Time Series Forecasting Models – Short Summary Table (2026)
+### 📊 Time Series Forecasting Models – Short Summary Table (2026)
 
 | Model                                 | Algorithm Type                      | Seasonality Handling     | Multiple Features      | Explainability                     | Execution Time  | Hyperparameter Tuning | Best Use Case                                 |
 | ------------------------------------- | ----------------------------------- | ------------------------ | ---------------------- | ---------------------------------- | --------------- | --------------------- | --------------------------------------------- |
@@ -13,4 +13,4 @@
 | **SARIMAX**                           | Statistical (ARIMA + Exogenous)     | ✅ Explicit               | ✅ Yes                  | ✅✅✅ Very high                      | ⚠ Medium        | ❌ Hard                | Strong statistical baseline, regulated setups |
 | **ETS / TBATS**                       | Statistical (Exponential Smoothing) | ✅✅✅ Complex              | ❌ No                   | ✅✅✅ Excellent                      | ✅ Fast          | ✅ Auto                | Simple seasonal data, small datasets          |
 
-***
+****
